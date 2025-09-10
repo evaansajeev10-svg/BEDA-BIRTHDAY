@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Beda!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Confetti Container -->
+    <div id="confetti-container"></div>
+    
+    <!-- Welcome Slide -->
+    <div id="welcome-slide" class="slide active">
+        <div class="welcome-content">
+            <h1 class="birthday-title">HAPPY BIRTHDAY BEDA</h1>
+            <button id="start-btn" class="start-button">Click to Start!</button>
+        </div>
+    </div>
+
+    <!-- Photo Collage Slide -->
+    <div id="photo-slide" class="slide">
+        <div class="photo-content">
+            <h2 class="photo-title">BEDA PHOTOS<br><span class="subtitle">(cuz why not idk what else to do I ain't good at ts)</span></h2>
+            <div class="photo-grid">
+                <img src="images/beda1.jpg" alt="Beda Photo 1" class="photo-item">
+                <img src="images/beda2.jpg" alt="Beda Photo 2" class="photo-item">
+                <img src="images/beda3.jpg" alt="Beda Photo 3" class="photo-item">
+                <img src="images/beda4.jpg" alt="Beda Photo 4" class="photo-item">
+                <img src="images/beda5.jpg" alt="Beda Photo 5" class="photo-item">
+                <img src="images/beda6.jpg" alt="Beda Photo 6" class="photo-item">
+            </div>
+        </div>
+    </div>
+
+    <!-- Beda Moments Audio Slide -->
+    <div id="audio-slide" class="slide">
+        <div class="audio-content">
+            <h2 class="audio-title">BEDA MOMENTS</h2>
+            <div class="audio-buttons">
+                <button class="audio-btn laugh-btn" onclick="playBedaAudio('laugh')">😂 Laugh</button>
+                <button class="audio-btn scream-btn" onclick="playBedaAudio('scream')">😱 Scream</button>
+                <button class="audio-btn singing-btn" onclick="playBedaAudio('singing')">🎵 Singing</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pre-Final Slide -->
+    <div id="pre-final-slide" class="slide">
+        <div class="pre-final-content">
+            <h1 class="showdown-title">NOW FOR THE FINAL SHOWDOWN</h1>
+            <button id="final-reveal-btn" class="reveal-button">🎉 Ready for the Surprise? 🎉</button>
+        </div>
+    </div>
+
+    <!-- Final Slide -->
+    <div id="final-slide" class="slide">
+        <div class="final-content">
+            <img src="images/final.jpg" alt="Final Surprise" class="final-image">
+            <h1 class="final-text">LABEDA🔥🔥</h1>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div id="navigation" class="nav-container">
+        <button id="prev-btn" class="nav-btn">← Previous</button>
+        <button id="next-btn" class="nav-btn">Next →</button>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="background-music" loop>
+        <source src="audio/background.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="laugh-audio">
+        <source src="audio/laugh.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="scream-audio">
+        <source src="audio/scream.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="singing-audio">
+        <source src="audio/singing.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="jolyne-music">
+        <source src="audio/jolyne.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
